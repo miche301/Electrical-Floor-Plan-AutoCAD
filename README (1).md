@@ -2,9 +2,6 @@
 
 A 2D electrical floor plan for a 12' × 16' room, drafted in AutoCAD and plotted as a construction-style sheet (E-1) at 1/4" = 1'-0".
 
-![Electrical floor plan, sheet E-1](Xie_Electrical_Floor_Plan_E-1.png)
-
-📄 **[View the PDF](Xie_Electrical_Floor_Plan_E-1.pdf)**
 
 ## What's on the Sheet
 
